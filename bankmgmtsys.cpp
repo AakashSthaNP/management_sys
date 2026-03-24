@@ -471,7 +471,7 @@ void BankingSystem::checkBalance() {
 }
 
 // =================================================================
-//                    5.  A C C O U N T   D E T A I L S
+//                    5.  A C C O U N T   D E T A I L S.
 // =================================================================
 void BankingSystem::showAccountDetails() {
     clearScreen();
